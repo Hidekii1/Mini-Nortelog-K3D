@@ -1,6 +1,6 @@
 # mini-nortelog-k8s
 
-[![CI - Validar y Desplegar en k3d](https://github.com/<tu-usuario>/mini-nortelog-k8s/actions/workflows/ci.yml/badge.svg)](https://github.com/<tu-usuario>/mini-nortelog-k8s/actions/workflows/ci.yml)
+[![CI - Validar y Desplegar en k3d](https://github.com/Hidekii1/Mini-Nortelog-K3D/actions/workflows/ci.yml/badge.svg)](https://github.com/Hidekii1/Mini-Nortelog-K3D/actions/workflows/ci.yml)
 
 Despliegue declarativo en Kubernetes (k3d/K3s) de la plataforma interna de **NorteLog**, una empresa ficticia de logística, con web corporativa, microservicio de seguimiento de envíos, PostgreSQL persistente, Adminer e Ingress con Traefik.
 
@@ -15,9 +15,9 @@ Despliegue declarativo en Kubernetes (k3d/K3s) de la plataforma interna de **Nor
 ```text
 +-----------------------------------------------------------------------+
 | Windows 11 (Navegador Web)                                            |
-|  - [http://web.nortelog.localhost:8080](http://web.nortelog.localhost:8080)                                 |
-|  - [http://envios.nortelog.localhost:8080](http://envios.nortelog.localhost:8080)                              |
-|  - [http://adminer.nortelog.localhost:8080](http://adminer.nortelog.localhost:8080)                             |
+|  - http://web.nortelog.localhost:8080                                 |
+|  - http://envios.nortelog.localhost:8080                              |
+|  - http://adminer.nortelog.localhost:8080                             |
 +-----------------------------------+-----------------------------------+
                                     | Reenvío automático localhost:8080
 +-----------------------------------v-----------------------------------+
