@@ -1,0 +1,15 @@
+# Variables de entorno con secretos reales
+.env
+.env.local
+.env.*.local
+
+# Configuraciones de acceso al clúster
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Archivos del sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

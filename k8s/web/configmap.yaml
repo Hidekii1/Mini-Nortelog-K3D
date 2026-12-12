@@ -1,0 +1,67 @@
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-html
+  namespace: mini-nortelog
+  labels:
+    app: web
+    part-of: mini-nortelog
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NorteLog | Logística y Transporte</title>
+      <style>
+        body {
+          font-family: system-ui, -apple-system, sans-serif;
+          background: #0f172a;
+          color: #f8fafc;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 100vh;
+          margin: 0;
+        }
+        .card {
+          background: #1e293b;
+          border: 1px solid #334155;
+          border-radius: 12px;
+          padding: 2.5rem;
+          max-width: 520px;
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+        h1 { color: #38bdf8; margin-top: 0; }
+        .badge {
+          display: inline-block;
+          background: #0284c7;
+          padding: 0.25rem 0.75rem;
+          border-radius: 999px;
+          font-size: 0.85rem;
+          margin-bottom: 1rem;
+        }
+        footer {
+          margin-top: 1.5rem;
+          padding-top: 1rem;
+          border-top: 1px solid #334155;
+          font-size: 0.9rem;
+          color: #94a3b8;
+        }
+      </style>
+    </head>
+    <body>
+      <main class="card">
+        <span class="badge">Kubernetes · k3d · K3s</span>
+        <h1>NorteLog S.L.</h1>
+        <p>Plataforma logística del norte peninsular. Infraestructura
+        desplegada sobre clúster local Kubernetes.</p>
+        <footer>
+          <strong>Autor:</strong> Oscar Barahona<br>
+          <strong>Fecha de despliegue:</strong> 03/12/2026
+        </footer>
+      </main>
+    </body>
+    </html>
